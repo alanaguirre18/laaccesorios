@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff8f7">
+<title>LA Accesorios · Fundas para iPhone</title>
+<meta name="description" content="Fundas y accesorios para iPhone. Tienda online de Rosario, Santa Fe.">
+<link rel="icon" href="/logo.png">
+<link rel="stylesheet" href="/store.css">
+<script type="module" src="/store.js"></script>
+</head>
+<body>
+<header class="header">
+  <a href="/" class="brand"><img src="/logo.png" alt="" width="42" height="42">LA Accesorios</a>
+  <nav aria-label="Navegación principal">
+    <a href="/#catalogo">Catálogo</a><a href="/?view=cuenta">Mi cuenta</a><a id="admin-link" href="/?view=admin" hidden>Administración</a>
+    <a class="bag" href="/?view=carrito">Carrito <span id="bag-count">0</span></a>
+  </nav>
+</header>
+<main id="main">
+  <div id="home">
+    <section class="hero" aria-labelledby="title">
+      <div class="hero-copy">
+        <p class="location">Rosario, Santa Fe</p>
+        <h1 id="title">Fundas para<br>tu iPhone.</h1>
+        <p>Encontrá fundas y accesorios para tu modelo.</p>
+        <a class="button" href="#catalogo">Ver catálogo <span aria-hidden="true">↗</span></a>
+      </div>
+      <img class="hero-photo" src="/coleccion.webp" alt="Fundas para iPhone en rosa y transparente">
+    </section>
+    <section id="catalogo" class="catalog">
+      <div class="section-top"><h2>Catálogo</h2><label class="filter" id="filter" hidden>Modelo <select id="model"><option value="">Todos</option></select></label></div>
+      <div id="products" class="grid" aria-live="polite"><p>Cargando catálogo…</p></div>
+    </section>
+  </div>
+  <section id="view" class="catalog view" hidden></section>
+</main>
+<footer>
+  <div><strong>LA Accesorios</strong><small>Rosario, Santa Fe</small></div>
+  <div><a href="/?view=privacidad">Privacidad</a><a href="https://www.instagram.com/accesorios.laa/">Instagram ↗</a></div>
+</footer>
+</body>
+</html>

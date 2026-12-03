@@ -1,0 +1,70 @@
+:root{font-family:system-ui,sans-serif;color:#291e23;background:#fffafa;--ink:#291e23;--muted:#6e525e;--pink:#f7e1e6;--line:#ebd9df;--berry:#6b354a}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column}
+a{color:inherit;text-decoration:none}
+a:hover{text-decoration:underline}
+button,input,select,textarea{font:inherit}
+:focus-visible{outline:3px solid #9b4b69;outline-offset:3px}
+button{cursor:pointer}
+button:disabled{cursor:default;opacity:.52}
+.header,footer{width:min(1200px,100%);margin:auto;display:flex;justify-content:space-between;align-items:center;padding:16px 32px;gap:18px}
+.header{border-bottom:1px solid var(--line)}
+.brand{display:flex;gap:10px;align-items:center;font-family:Georgia,serif;font-weight:bold;font-size:1.28rem;white-space:nowrap}
+.brand img{border-radius:50%;display:block}
+nav,footer>div:last-child{display:flex;align-items:center;gap:22px;font-size:.9rem}
+.bag{padding:8px 12px;border:1px solid var(--line);border-radius:999px;display:flex;gap:8px;align-items:center}
+.bag span{font-size:.72rem;color:#fff;background:var(--berry);border-radius:999px;min-width:20px;text-align:center;padding:2px 4px}
+main{width:min(1200px,100%);margin:0 auto;flex:1;padding:34px 32px 55px}
+.hero{display:grid;grid-template-columns:1fr 1.15fr;min-height:420px;border-radius:18px;overflow:hidden;background:#f8e8eb}
+.hero-copy{padding:clamp(26px,6vw,76px);align-self:center}
+.hero-copy p{color:var(--muted)}
+.location{font-size:.88rem;margin:0 0 15px}
+h1,h2{font-family:Georgia,serif;font-weight:400;letter-spacing:-.045em;margin:0}
+h1{font-size:clamp(3.1rem,6.8vw,6.75rem);line-height:.92}
+h2{font-size:clamp(2rem,4vw,3.1rem)}
+h3,p{margin:0 0 .65rem}
+.hero-copy h1+p{margin:22px 0}
+.hero-photo{width:100%;height:100%;min-height:100%;object-fit:cover;display:block}
+.button,button.primary{border:1px solid var(--ink);background:var(--ink);color:white;border-radius:8px;padding:11px 16px;display:inline-flex;align-items:center;gap:12px;text-decoration:none}
+.button:hover,button.primary:hover{background:var(--berry);text-decoration:none}
+.catalog{margin-top:42px;scroll-margin-top:16px}
+.view{margin-top:0}
+.section-top{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px}
+.product,.card,.empty{border:1px solid var(--line);border-radius:14px;background:white}
+.empty,.card{padding:20px}
+.product{overflow:hidden;display:flex;flex-direction:column}
+.product img,.photo-placeholder{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--pink)}
+.product-body{padding:16px;flex:1;display:flex;flex-direction:column;gap:6px}
+.product-body .primary{margin-top:auto;align-self:start}
+.muted,small{color:var(--muted)}
+small{display:block;margin-top:4px}
+.filter{display:flex;align-items:center;gap:8px;font-size:.9rem}
+footer{border-top:1px solid var(--line);margin-top:0}
+.stack{display:grid;gap:14px}
+.view>h2{margin-bottom:18px}
+.card{max-width:780px}
+.form{max-width:480px}
+.form label{display:grid;gap:5px}
+.form .check{display:flex;align-items:center}
+input,textarea,select{max-width:100%;border:1px solid #d5b9c4;border-radius:8px;background:white;padding:8px;color:var(--ink)}
+input[type=number]{width:6rem}
+.secondary{background:white;border:1px solid #d5b9c4;padding:8px 12px;border-radius:8px;color:var(--ink)}
+.actions,.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.row{justify-content:space-between;border-bottom:1px solid var(--line);padding:12px 0}
+.status{color:var(--berry)}
+.wide{max-width:100%}
+.preview-photo{width:110px;height:85px;object-fit:cover;border-radius:8px}
+@media(max-width:690px){
+ .header,footer,main{padding-left:16px;padding-right:16px}
+ .header{flex-wrap:wrap;gap:8px}
+ nav{gap:14px;flex-wrap:wrap}
+ main{padding-top:18px}
+ .hero{grid-template-columns:1fr;min-height:0}
+ .hero-copy{padding:32px 24px}
+ .hero-photo{height:auto;aspect-ratio:4/3}
+ .catalog{margin-top:30px}
+ .view{margin-top:0}
+ footer>div:last-child{gap:10px;flex-wrap:wrap}
+}
